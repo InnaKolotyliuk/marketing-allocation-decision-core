@@ -1,0 +1,18 @@
+[project]
+name = "delve-deeper"
+version = "0.1.0"
+description = "AI-assisted marketing budget allocator with deterministic constraints and LLM strategy interpretation."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=1.2.5",
+    "openai>=2.41.1",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.15.17",
+]

@@ -1,0 +1,137 @@
+{
+  "cases": [
+    {
+      "eval_case_id": "case_1_min_viable_spend",
+      "total_budget_valid": true,
+      "allocation_accuracy": 1.0,
+      "action_accuracy": 1.0,
+      "average_risk_flag_recall": 1.0,
+      "campaign_results": [
+        {
+          "campaign_id": "google_search_retargeting",
+          "predicted_spend": 85000,
+          "target_spend": 85000,
+          "spend_within_10pct": true,
+          "predicted_action": "scale",
+          "expected_action": "scale",
+          "action_match": true,
+          "predicted_risk_flags": [
+            "platform_concentration"
+          ],
+          "expected_risk_flags": [],
+          "risk_flag_recall": 1.0
+        },
+        {
+          "campaign_id": "tiktok_display_prospecting",
+          "predicted_spend": 0,
+          "target_spend": 0,
+          "spend_within_10pct": true,
+          "predicted_action": "pause",
+          "expected_action": "pause",
+          "action_match": true,
+          "predicted_risk_flags": [
+            "below_min_spend"
+          ],
+          "expected_risk_flags": [
+            "below_min_spend"
+          ],
+          "risk_flag_recall": 1.0
+        }
+      ]
+    },
+    {
+      "eval_case_id": "case_2_opportunity_cost_and_saturation",
+      "total_budget_valid": true,
+      "allocation_accuracy": 1.0,
+      "action_accuracy": 1.0,
+      "average_risk_flag_recall": 1.0,
+      "campaign_results": [
+        {
+          "campaign_id": "meta_retargeting_core",
+          "predicted_spend": 41250,
+          "target_spend": 40000,
+          "spend_within_10pct": true,
+          "predicted_action": "reduce",
+          "expected_action": "reduce",
+          "action_match": true,
+          "predicted_risk_flags": [
+            "volatility"
+          ],
+          "expected_risk_flags": [
+            "volatility"
+          ],
+          "risk_flag_recall": 1.0
+        },
+        {
+          "campaign_id": "google_prospecting_broad",
+          "predicted_spend": 43750,
+          "target_spend": 45000,
+          "spend_within_10pct": true,
+          "predicted_action": "scale",
+          "expected_action": "scale",
+          "action_match": true,
+          "predicted_risk_flags": [],
+          "expected_risk_flags": [],
+          "risk_flag_recall": 1.0
+        }
+      ]
+    },
+    {
+      "eval_case_id": "case_3_platform_concentration",
+      "total_budget_valid": true,
+      "allocation_accuracy": 1.0,
+      "action_accuracy": 1.0,
+      "average_risk_flag_recall": 1.0,
+      "campaign_results": [
+        {
+          "campaign_id": "meta_1",
+          "predicted_spend": 23375,
+          "target_spend": 23375,
+          "spend_within_10pct": true,
+          "predicted_action": "reduce",
+          "expected_action": "reduce",
+          "action_match": true,
+          "predicted_risk_flags": [
+            "platform_concentration"
+          ],
+          "expected_risk_flags": [
+            "platform_concentration"
+          ],
+          "risk_flag_recall": 1.0
+        },
+        {
+          "campaign_id": "meta_2",
+          "predicted_spend": 23375,
+          "target_spend": 23375,
+          "spend_within_10pct": true,
+          "predicted_action": "reduce",
+          "expected_action": "reduce",
+          "action_match": true,
+          "predicted_risk_flags": [
+            "platform_concentration"
+          ],
+          "expected_risk_flags": [
+            "platform_concentration"
+          ],
+          "risk_flag_recall": 1.0
+        },
+        {
+          "campaign_id": "google_1",
+          "predicted_spend": 38250,
+          "target_spend": 38250,
+          "spend_within_10pct": true,
+          "predicted_action": "scale",
+          "expected_action": "scale",
+          "action_match": true,
+          "predicted_risk_flags": [],
+          "expected_risk_flags": [],
+          "risk_flag_recall": 1.0
+        }
+      ]
+    }
+  ],
+  "average_allocation_accuracy": 1.0,
+  "average_action_accuracy": 1.0,
+  "average_risk_flag_recall": 1.0,
+  "all_total_budgets_valid": true
+}

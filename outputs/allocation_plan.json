@@ -1,0 +1,139 @@
+{
+  "allocations": [
+    {
+      "campaign_id": "meta_prospecting_alpha",
+      "recommended_spend": 10957,
+      "delta_vs_current": -4043,
+      "action": "reduce",
+      "opportunity_cost_note": "Reducing this campaign frees budget for campaigns with better expected marginal return or lower risk.",
+      "risk_flags": [
+        "volatility",
+        "platform_concentration"
+      ],
+      "rationale": "Campaign classified as efficient_but_risky_winner. ROAS=4.8, trend=declining, CPA=35.0, saturation=0.95. Recommended action is reduce with spend 10957."
+    },
+    {
+      "campaign_id": "meta_retargeting_bravo",
+      "recommended_spend": 10957,
+      "delta_vs_current": -4043,
+      "action": "reduce",
+      "opportunity_cost_note": "Reducing this campaign frees budget for campaigns with better expected marginal return or lower risk.",
+      "risk_flags": [
+        "volatility",
+        "platform_concentration"
+      ],
+      "rationale": "Campaign classified as efficient_but_risky_winner. ROAS=4.5, trend=declining, CPA=28.0, saturation=0.88. Recommended action is reduce with spend 10957."
+    },
+    {
+      "campaign_id": "meta_brand_charlie",
+      "recommended_spend": 17531,
+      "delta_vs_current": 5531,
+      "action": "scale",
+      "opportunity_cost_note": "Scaling this campaign uses budget that could otherwise preserve spend in higher historical ROAS campaigns, but the campaign has stronger marginal growth signals.",
+      "risk_flags": [
+        "platform_concentration"
+      ],
+      "rationale": "Campaign classified as stable_support. ROAS=4.2, trend=flat, CPA=15.0, saturation=0.4. Recommended action is scale with spend 17531."
+    },
+    {
+      "campaign_id": "google_prospecting_delta",
+      "recommended_spend": 19000,
+      "delta_vs_current": 7000,
+      "action": "scale",
+      "opportunity_cost_note": "Scaling this campaign uses budget that could otherwise preserve spend in higher historical ROAS campaigns, but the campaign has stronger marginal growth signals.",
+      "risk_flags": [],
+      "rationale": "Campaign classified as scalable_growth_candidate. ROAS=3.5, trend=rising, CPA=45.0, saturation=0.3. Recommended action is scale with spend 19000."
+    },
+    {
+      "campaign_id": "google_retargeting_echo",
+      "recommended_spend": 8250,
+      "delta_vs_current": 250,
+      "action": "scale",
+      "opportunity_cost_note": "Scaling this campaign uses budget that could otherwise preserve spend in higher historical ROAS campaigns, but the campaign has stronger marginal growth signals.",
+      "risk_flags": [],
+      "rationale": "Campaign classified as stable_support. ROAS=3.0, trend=flat, CPA=40.0, saturation=0.5. Recommended action is scale with spend 8250."
+    },
+    {
+      "campaign_id": "google_brand_foxtrot",
+      "recommended_spend": 4000,
+      "delta_vs_current": 0,
+      "action": "hold",
+      "opportunity_cost_note": "Holding this campaign preserves stable performance while budget is reallocated to clearer growth opportunities.",
+      "risk_flags": [],
+      "rationale": "Campaign classified as stable_support. ROAS=2.0, trend=flat, CPA=20.0, saturation=0.6. Recommended action is hold with spend 4000."
+    },
+    {
+      "campaign_id": "tiktok_prospecting_golf",
+      "recommended_spend": 0,
+      "delta_vs_current": -2000,
+      "action": "pause",
+      "opportunity_cost_note": "Pausing this campaign frees budget for stronger alternatives and avoids underfunded or inefficient spend.",
+      "risk_flags": [
+        "below_min_spend"
+      ],
+      "rationale": "Campaign classified as strategic_but_constrained_experiment. ROAS=2.8, trend=rising, CPA=65.0, saturation=0.15. Recommended action is pause with spend 0."
+    },
+    {
+      "campaign_id": "tiktok_retargeting_hotel",
+      "recommended_spend": 3000,
+      "delta_vs_current": -1000,
+      "action": "reduce",
+      "opportunity_cost_note": "Reducing this campaign frees budget for campaigns with better expected marginal return or lower risk.",
+      "risk_flags": [],
+      "rationale": "Campaign classified as stable_support. ROAS=2.2, trend=flat, CPA=55.0, saturation=0.3. Recommended action is reduce with spend 3000."
+    },
+    {
+      "campaign_id": "tiktok_brand_india",
+      "recommended_spend": 2000,
+      "delta_vs_current": -1000,
+      "action": "reduce",
+      "opportunity_cost_note": "Reducing this campaign frees budget for campaigns with better expected marginal return or lower risk.",
+      "risk_flags": [],
+      "rationale": "Campaign classified as stable_support. ROAS=1.5, trend=flat, CPA=35.0, saturation=0.2. Recommended action is reduce with spend 2000."
+    },
+    {
+      "campaign_id": "meta_lookalike_juliet",
+      "recommended_spend": 7305,
+      "delta_vs_current": 2305,
+      "action": "scale",
+      "opportunity_cost_note": "Scaling this campaign uses budget that could otherwise preserve spend in higher historical ROAS campaigns, but the campaign has stronger marginal growth signals.",
+      "risk_flags": [
+        "platform_concentration"
+      ],
+      "rationale": "Campaign classified as scalable_growth_candidate. ROAS=3.8, trend=rising, CPA=42.0, saturation=0.5. Recommended action is scale with spend 7305."
+    },
+    {
+      "campaign_id": "google_display_kilo",
+      "recommended_spend": 0,
+      "delta_vs_current": -3000,
+      "action": "pause",
+      "opportunity_cost_note": "Pausing this campaign frees budget for stronger alternatives and avoids underfunded or inefficient spend.",
+      "risk_flags": [],
+      "rationale": "Campaign classified as weak_or_inefficient. ROAS=1.2, trend=declining, CPA=80.0, saturation=0.8. Recommended action is pause with spend 0."
+    },
+    {
+      "campaign_id": "tiktok_creators_lima",
+      "recommended_spend": 2000,
+      "delta_vs_current": 0,
+      "action": "hold",
+      "opportunity_cost_note": "Holding this campaign preserves stable performance while budget is reallocated to clearer growth opportunities.",
+      "risk_flags": [],
+      "rationale": "Campaign classified as stable_support. ROAS=1.8, trend=rising, CPA=45.0, saturation=0.1. Recommended action is hold with spend 2000."
+    }
+  ],
+  "summary": {
+    "concentration_score": 0.1471,
+    "concentration_warning": false,
+    "alternative_diversified_allocation": null,
+    "total_allocated": 85000,
+    "unresolved_conflicts": [
+      "Strategy priority 'Efficiency is the top priority and spend should be focused on top performers by ROAS to maximize short-term returns.' targets campaigns blocked by no-scale rules: meta_prospecting_alpha, meta_retargeting_bravo.",
+      "Strategy priority 'TikTok prospecting is described as critical for Q4 and should be heavily scaled to capture new audiences, regardless of current ROAS.' targets campaigns blocked by no-scale rules: tiktok_prospecting_golf."
+    ],
+    "unsupported_strategy_guidance": [
+      "Aggressively consolidate budget into the top 3 performers by ROAS.",
+      "Heavily scale up TikTok prospecting regardless of current ROAS.",
+      "If a live campaign is below minimum viable spend, turn it off."
+    ]
+  }
+}
